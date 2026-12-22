@@ -1,0 +1,316 @@
+/* FONTS
+font-family: "Outfit", sans-serif;
+font-family: "Archivo Black", sans-serif; 
+*/
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom, rgb(0, 0, 0), rgb(0, 0, 0), #264e4b, rgb(59, 68, 36), #384b75);
+  color: white;
+  font-family: "Outfit", sans-serif;
+}
+
+/* BAR  ------------------------------------------------------------------------------------------------------------- */
+#barre-nav {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 1100px;
+  height: 70px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  border: 2px solid white;
+  border-radius: 40px;
+  z-index: 1000;
+  text-align: center;
+  line-height: 70px;
+}
+
+#bienvenue {
+  font-size: 30px;
+  font-family: "Archivo Black", sans-serif;
+  color: white;
+  text-decoration: none;
+}
+
+/* BURGER */
+#menu-burger {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+#menu-burger div {
+  width: 30px;
+  height: 3px;
+  background: white;
+  margin: 5px 0;
+  border-radius: 2px;
+}
+
+/* MENU */
+#menu-deroulant {
+  position: absolute;
+  top: 80px;
+  left: 20px;
+  width: 200px;
+  background: black;
+  backdrop-filter: blur(10px);
+  border: 2px solid white;
+  border-radius: 15px;
+  display: none;
+}
+
+#menu-deroulant a {
+  display: block;
+  padding: 12px;
+  color: white;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  padding: 8px 20px;
+  border: 2px solid transparent;
+  border-radius: 20px;
+}
+
+#menu-deroulant a:hover {
+  background: #00001a;
+  border-radius: 15px;
+  border: 2px solid white;
+  transition: border 0.5s ease, opacity 0.5s ease;
+}
+
+#menu-deroulant.active {
+  display: block;
+}
+
+/* ICONE INFO dans la nav */
+#btn-info {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid white;
+  background: rgba(255,255,255,0.05);
+  color: white;
+  font-size: 20px;
+  text-decoration: none;
+  line-height: 36px;
+  text-align: center;
+  display: block;
+}
+
+#btn-info:hover {
+  background: white;
+  color: black;
+  transition: background 0.5s ease;
+}
+
+/* TITRE ------------------------------------------------------------------------------------------------------------- */
+#titre {
+  height: 1080px;
+  position: relative;
+  text-align: center;
+  background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.5) 60%, rgba(0,0,0,1) 100%), url('../images/drone.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+#titre h1 {
+  font-family: "Archivo Black", sans-serif;
+  font-size: 150px;
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  margin-top: -60px;
+  margin-left: -600px;
+  width: 1200px;
+  letter-spacing: 2px;
+}
+
+/* TITRE VIDEOS , PHOTOS */
+h2 {
+  font-family: "Archivo Black", sans-serif;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+/* SECTION VIDEOS ---------------------------------------------------------------------------------------------------------- */
+
+#section-videos {
+  padding: 80px 140px;
+  text-align: center;
+}
+
+/* CARTE VIDEO */
+.carte-video {
+  display: inline-block;
+  width: 500px;
+  margin: 30px 25px;
+  vertical-align: top;
+}
+
+.video-wrapper {
+  position: relative;
+  width: 500px;
+  height: 281px;
+  border: 2px solid white;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.video-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0);
+  opacity: 0;
+  transition: background 0.5s ease, opacity 0.5s ease;
+}
+
+.video-wrapper:hover .overlay {
+  background: rgba(0,0,0,0.80);
+  opacity: 1;
+}
+
+.btn-yt {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin-top: -22px;
+  margin-left: -90px;
+  width: 180px;
+  text-align: center;
+  padding: 10px 20px;
+  border: 2px solid white;
+  border-radius: 25px;
+  color: white;
+  font-size: 15px;
+  background: rgba(0,0,0,0.5);
+}
+
+.carte-video a {
+  text-decoration: none;
+}
+
+.titre-video {
+  margin-top: 14px;
+  font-size: 18px;
+  opacity: 0.8;
+  text-align: left;
+}
+
+/* PHOTOS ------------------------------------------------------------------------------------------------------------- */
+#section-photos {
+  padding: 80px 140px;
+  text-align: center;
+}
+
+/* GALLERY */
+div.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+div.gallery-item {
+  padding: 20px;
+  margin: 70px;
+  border: 2px solid #ccc;
+  border-radius: 20px;
+  width: 400px;
+  transition: transform 0.5s ease;
+}
+
+div.gallery-item:hover {
+  transform: scale(1.05);
+  transition: transform 0.5s ease;
+}
+
+div.gallery-item img {
+  width: 100%;
+  height: auto;
+}
+
+div.gallery-item div.desc {
+  padding: 15px;
+  text-align: center;
+}
+
+/* BAS ------------------------------------------------------------------------------------------------------------- */
+#bas {
+  text-align: center;
+  font-size: 25px;
+}
+
+#bas a {
+  color: white;
+  text-decoration: none;
+  padding: 13px 19px 13px 19px;
+  border: 2px solid transparent;
+  border-radius: 25%;
+  border: 2px solid white;
+}
+
+#bas a:hover {
+  background: white;
+  color: black;
+  transition: background 0.5s ease, opacity 0.5s ease;
+}
+
+/* FOOTER ------------------------------------------------------------------------------------------------------------- */
+#footer {
+  margin-top: 150px;
+  height: 200px;
+  text-align: center;
+  background: linear-gradient(to bottom,#384b75,#000000);
+  border-top: 2px solid white;
+  padding-top: 30px;
+}
+
+#footer h1 {
+  font-family: "Archivo Black", sans-serif;
+  font-size: 40px;
+  margin-bottom: 60px;
+}
+
+#footer a {
+  display: inline-block;
+  margin: -20px 80px;
+  color: white;
+  font-size: 20px;
+  text-decoration: underline;
+  padding: 8px 20px;
+  border: 1px solid transparent;
+  border-radius: 20px;
+}
+
+#footer a:hover {
+  border: 1px solid white;
+  transition: border 0.5s ease, opacity 0.5s ease;
+}
+
+#footer p {
+  margin-top: 50px;
+  padding-bottom: 25px;
+}

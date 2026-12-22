@@ -1,0 +1,281 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom, black, black, #00001a, rgb(0, 0, 44));
+  color: white;
+  font-family: "Outfit", sans-serif;
+}
+
+/* BAR  ------------------------------------------------------------------------------------------------------------- */
+#barre-nav {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 1100px;
+  height: 70px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  border: 2px solid white;
+  border-radius: 40px;
+  z-index: 1000;
+  text-align: center;
+  line-height: 70px;
+}
+
+#bienvenue {
+  font-size: 30px;
+  font-family: "Archivo Black", sans-serif;
+  color: white;
+  text-decoration: none;
+}
+
+/* BURGER */
+#menu-burger {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+#menu-burger div {
+  width: 30px;
+  height: 3px;
+  background: white;
+  margin: 5px 0;
+  border-radius: 2px;
+}
+
+/* MENU */
+#menu-deroulant {
+  position: absolute;
+  top: 80px;
+  left: 20px;
+  width: 200px;
+  background: black;
+  backdrop-filter: blur(10px);
+  border: 2px solid white;
+  border-radius: 15px;
+  display: none;
+}
+
+#menu-deroulant a {
+  display: block;
+  padding: 12px;
+  color: white;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  padding: 8px 20px;
+  border: 1px solid transparent;
+  border-radius: 20px;
+}
+
+#menu-deroulant a:hover {
+  background: #00001a;
+  border-radius: 15px;
+  border: 1px solid white;
+  transition: border 0.5s ease, opacity 0.5s ease;
+}
+
+#menu-deroulant.active {
+  display: block;
+}
+
+/* ICONE INFO dans la nav */
+#btn-info {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid white;
+  background: rgba(255,255,255,0.05);
+  color: white;
+  font-size: 20px;
+  text-decoration: none;
+  line-height: 36px;
+  text-align: center;
+  display: block;
+}
+
+#btn-info:hover {
+  background: white;
+  color: black;
+  transition: background 0.5s ease;
+}
+
+/* SECTIONS ------------------------------------------------------------------------------------------------------------- */
+#accueil {
+  height: 600px;
+  text-align: center;
+  padding-top: 200px;
+}
+
+#image-nomprenom {
+  padding-top: 50px;
+  margin-top: -250px;
+  width: 90%;
+  max-width: 2000px;
+}
+
+/* SECTION SOMMAIRE ------------------------------------------------------------------------------------------------------ */
+#sommaire {
+  padding: 250px 20px;
+  text-align: center;
+}
+
+#sommaire h1 {
+  font-family: "Archivo Black", sans-serif;
+  font-size: 60px;
+  margin-bottom: 60px;
+}
+
+.widget {
+  display: inline-block;
+  width: 300px;
+  height: 500px;
+  margin: 20px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  border: 2px solid white;
+  border-radius: 20px;
+  position: relative;
+  vertical-align: top;
+}
+
+.widget p {
+  margin-top: 40px;
+  font-size: 20px;
+}
+
+.widget img {
+  width: 220px;
+  border-radius: 20px;
+  margin-top: 50px;
+  border: 2px solid white;
+}
+
+.widget a {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 8px 20px;
+  border: 1px solid white;
+  border-radius: 20px;
+  text-decoration: none;
+  color: white;
+}
+
+.widget a:hover {
+  background: white;
+  color: black;
+  transition: background 0.5s ease, opacity 0.5s ease;
+}
+
+/* BIO ------------------------------------------------------------------------------------------------------------- */
+#bio {
+  padding-left: 200px;
+}
+
+#bio img {
+  width: 300px;
+  border-radius: 20px;
+  float: left;
+  margin-right: 40px;
+  transition: transform 0.5s ease;
+}
+
+#bio img:hover {
+  border: 2px solid white;
+  transition: border 0.5s ease, opacity 0.5s ease;
+  transform: scale(1.05);
+  transition: transform 0.5s ease;
+}
+
+#bio h1 {
+  font-family: "Archivo Black", sans-serif;
+  font-size: 60px;
+  margin-bottom: 60px;
+}
+
+#bio p {
+  margin-top: 40px;
+  font-size: 20px;
+  margin-right: 200px;
+}
+
+#bio div {
+  overflow: hidden; /* évite les bugs avec float */
+}
+
+/* BAS ------------------------------------------------------------------------------------------------------------- */
+#bas {
+  text-align: center;
+  font-size: 25px;
+  margin-top: 30px;
+}
+
+#bas a {
+  color: white;
+  text-decoration: none;
+  padding: 13px 19px 13px 19px;
+  border: 2px solid transparent;
+  border-radius: 25%;
+  border: 2px solid white;
+}
+
+#bas a:hover {
+  background: white;
+  color: black;
+  transition: background 0.5s ease, opacity 0.5s ease;
+}
+
+
+/* FOOTER ------------------------------------------------------------------------------------------------------------- */
+#footer {
+  margin-top: 50px;
+  height: 200px;
+  text-align: center;
+  background-color: black;
+
+  border-top: 2px solid white; /* petite bordure au dessus */
+
+  padding-top: 30px;
+}
+
+#footer h1 {
+  font-family: "Archivo Black", sans-serif;
+  font-size: 40px;
+  margin-bottom: 60px;
+}
+
+/* liens */
+#footer a {
+  display: inline-block;
+  margin: -20px 80px;
+  color: white;
+  font-size: 20px;
+  text-decoration: underline;
+  padding: 8px 20px;
+  border: 1px solid transparent;
+  border-radius: 20px;
+}
+
+#footer a:hover {
+  border: 1px solid white;
+  transition: border 0.5s ease, opacity 0.5s ease;
+}
+
+#footer p {
+  margin-top: 50px;
+  padding-bottom: 25px;
+}
