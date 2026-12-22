@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programmation | Matthieu Hoedts</title>
+  <link rel="stylesheet" href="stylesheets/style-cat3.css">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav id="barre-nav">
+
+  <div id="menu-burger">
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+
+  <a id="bienvenue" href="#top">Bienvenue</a>
+
+  <!-- ICONE CONTACT -->
+  <a id="btn-info" href="contact.html">💬</a>
+
+  <div id="menu-deroulant">
+    <a href="index.html">Retour à l'accueil</a>
+    <a href="cat1.html">Vidéo/Photo</a>
+    <a href="cat2.html">Créations Digitales</a>
+    <a href="cat3.html">Programmation</a>
+  </div>
+
+</nav>
+
+<!-- TITRE -->
+<section id="titre">
+  <h1>Programmation</h1>
+</section>
+
+<!-- Le Cône -->
+<section id="section-lc">
+
+  <h2>Site Web : Le Cône</h2>
+
+  <div class="lc1">
+    <div class="lc1-item">
+      <a target="_blank" href="images/lc1.png">
+        <img src="images/lc1.png" alt="Capture d'écran du site web de Le Cône" width="600" height="400">
+      </a>
+      <div class="desc">Capture d'écran du site web de Le Cône</div>
+    </div>
+  </div>
+
+  <p>
+    Durant la SAé : Produire un site web, j'ai eu l'opportunité de créer un site web sur un FoodTruck, utilisant les bases d'intégration comme le HTML et le CSS. J'ai choisi de créer un site pour "Le Cône", un FoodTruck spécialisé dans les cônes de frites. Ce projet m'a permis de mettre en pratique mes compétences en développement web tout en explorant la création d'une identité visuelle cohérente pour une entreprise fictive.
+    <br></br>
+    L'aspect technique reprèsente une part importante de ce projet, mais j'ai également accordé une attention particulière à l'esthétique et à l'expérience utilisateur. J'ai utilisé des couleurs chaudes et des éléments graphiques pour refléter l'ambiance conviviale et dynamique d'un FoodTruck, tout en utilisant Javascript notamment pour les menus (voir image ci dessous) pour rendre le site plus interactif et engageant.
+  </p>
+
+  <div class="lc-gallery">
+
+    <div class="lc-gallery-item">
+      <a target="_blank" href="images/lc3.png">
+        <img src="images/lc3.png" alt="Code HTML (partie Menus)" width="600" height="400">
+      </a>
+      <div class="desc">Code HTML (partie Menus)</div>
+    </div>
+
+    <div class="lc-gallery-item">
+      <a target="_blank" href="images/lc2.png">
+        <img src="images/lc2.png" alt="Code Javascript (partie Menus)" width="600" height="400">
+      </a>
+      <div class="desc">Code Javascript (partie Menus)</div>
+    </div>
+
+</section>
+
+<section id="bas">
+  <a href="#top">↑</a>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <h1>C'était mon Portfolio.</h1>
+  <a href="index.html">Accueil</a>
+  <a href="#section-lc">Site Web</a>
+  <p>©2026 - Portfolio - Réalisé par Matthieu Hoedts</p>
+</footer>
+
+<script>
+const burger = document.getElementById("menu-burger");
+const menu = document.getElementById("menu-deroulant");
+
+burger.addEventListener("click", () => {
+  menu.classList.toggle("active");
+});
+
+window.addEventListener("click", (e) => {
+  if (!burger.contains(e.target) && !menu.contains(e.target)) {
+    menu.classList.remove("active");
+  }
+});
+</script>
+
+</body>
+</html>

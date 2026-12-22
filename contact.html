@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Me contacter | Matthieu Hoedts</title>
+  <link rel="stylesheet" href="stylesheets/style-contact.css">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav id="barre-nav">
+
+  <div id="menu-burger">
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+
+  <a id="bienvenue" href="#top">Bienvenue</a>
+
+  <a id="btn-info" href="#top">💬</a>
+
+  <div id="menu-deroulant">
+    <a href="index.html">Retour à l'accueil</a>
+    <a href="cat1.html">Vidéo/Photo</a>
+    <a href="cat2.html">Créations Digitales</a>
+    <a href="cat3.html">Programmation</a>
+  </div>
+
+</nav>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h1>Me contacter</h1>
+
+  <!-- Remplace TON_ID_FORMSPREE par ton vrai ID -->
+  <form action="https://formspree.io/f/mdajzogp" method="POST">
+
+    <input type="text"  name="nom"     placeholder="Nom et prénom"  required>
+    <input type="email" name="email"   placeholder="Adresse e-mail"  required>
+    <textarea           name="message" placeholder="Votre message..."  required></textarea>
+
+    <button type="submit">Envoyer</button>
+
+  </form>
+</section>
+
+<footer id="footer">
+  <h1>C'était mon Portfolio.</h1>
+  <a href="index.html">Retour à l'accueil</a>
+  <p>©2026 - Portfolio - Réalisé par Matthieu Hoedts</p>
+</footer>
+
+<script>
+const burger = document.getElementById("menu-burger");
+const menu = document.getElementById("menu-deroulant");
+
+burger.addEventListener("click", () => {
+  menu.classList.toggle("active");
+});
+
+window.addEventListener("click", (e) => {
+  if (!burger.contains(e.target) && !menu.contains(e.target)) {
+    menu.classList.remove("active");
+  }
+});
+</script>
+
+</body>
+</html>

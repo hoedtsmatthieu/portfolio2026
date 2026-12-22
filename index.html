@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Matthieu Hoedts</title>
+  <link rel="stylesheet" href="stylesheets/style-portfolio.css">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav id="barre-nav">
+
+  <div id="menu-burger">
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+
+  <a id="bienvenue" href="#top">Bienvenue</a>
+
+  <!-- ICONE CONTACT -->
+  <a id="btn-info" href="contact.html">💬</a>
+
+  <div id="menu-deroulant">
+    <a href="cat1.html">Vidéo/Photo</a>
+    <a href="cat2.html">Créations Digitales</a>
+    <a href="cat3.html">Programmation</a>
+    <a href="#top">Retour en haut</a>
+  </div>
+
+</nav>
+
+<!-- ACCUEIL -->
+<section id="accueil">
+  <img src="images/nomprenom.png" alt="Nom" id="image-nomprenom">
+</section>
+
+<section id="sommaire">
+  <h1>SOMMAIRE</h1>
+
+  <div class="widget">
+    <p>Production Vidéo / Photo</p>
+    <img src="images/video1.png" alt="Image de fond pour production audio/vidéo">
+    <a href="cat1.html">Voir</a>
+  </div>
+
+  <div class="widget">
+    <p>Créations Digitales</p>
+    <img src="images/desig1.png" alt="Image de fond pour créations digitales">
+    <a href="cat2.html">Voir</a>
+  </div>
+
+  <div class="widget">
+    <p>Programmation</p>
+    <img src="images/prog1.png" alt="Image de fond pour programmation">
+    <a href="cat3.html">Voir</a>
+  </div>
+
+</section>
+
+<!-- BIO -->
+<section id="bio">
+  
+  <a href="images/moi.jpg">
+    <img src="images/moi.jpg" alt="Moi">
+  </a>
+
+  <div>
+    <h1>Biographie</h1>
+    <p>
+Je m'appelle Matthieu Hoedts, j'ai 19 ans et je suis actuellement étudiant en BUT Métiers du Multimédia et de l'Internet à 
+l'Université de Rouen Normandie. <br><br>
+Au cours de ma formation, nous abordons principalement trois grands axes. Le premier concerne la production audiovisuelle 
+(photo et vidéo). Particulièrement intéressé par l'image en général, je porte un fort intérêt à la vidéographie, et je 
+pratique personnellement la prise de vue par drone ainsi que la photographie.<br><br>
+Le deuxième axe est celui de la création digitale. Doté d'une imagination débordante, c'est pour moi un véritable terrain 
+de jeu : j'y exprime mes idées tout en respectant les codes du design, afin de proposer des contenus cohérents et pertinents.<br><br>
+Enfin, le troisième axe porte sur les langages de programmation et la mise en ligne de sites web. J'apprécie particulièrement 
+cet aspect plus technique, qui mêle expérience utilisateur (UX) et compréhension des mécanismes internes du web.
+    </p>
+  </div>
+</section>
+
+<section id="bas">
+  <a href="#top">↑</a>
+</section>
+
+<footer id="footer">
+  <h1>C'était mon Portfolio.</h1>
+  <a href="#accueil">Accueil</a>
+  <a href="#sommaire">Sommaire</a>
+  <a href="contact.html">Contact</a>
+  <p>©2026 - Portfolio - Réalisé par Matthieu Hoedts</p>
+</footer>
+
+<script>
+const burger = document.getElementById("menu-burger");
+const menu = document.getElementById("menu-deroulant");
+
+burger.addEventListener("click", () => {
+  menu.classList.toggle("active");
+});
+
+window.addEventListener("click", (e) => {
+  if (!burger.contains(e.target) && !menu.contains(e.target)) {
+    menu.classList.remove("active");
+  }
+});
+</script>
+
+</body>
+</html>
